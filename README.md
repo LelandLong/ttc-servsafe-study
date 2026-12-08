@@ -2,7 +2,7 @@
 
 A Progressive Web App (PWA) for culinary course study at Trident Technical College. Supports CUL-104 (ServSafe) and CUL-105 (Kitchen Fundamentals) with quiz questions, flashcards, gamified learning, cloud sync, live tests, and professor dashboard. Ratatouille-inspired rat chef theme.
 
-**Version:** 06-11-2026-1
+**Version:** 10-18-2026-1
 **Deployment:** GitHub Pages
 **Backend:** Convex Cloud (`https://cautious-monitor-526.convex.cloud`)
 
@@ -24,8 +24,8 @@ A Progressive Web App (PWA) for culinary course study at Trident Technical Colle
 ## ✨ Features
 
 ### Student Features
-- **Multi-Course Support:** CUL-104 (ServSafe), CUL-105 (Kitchen Fundamentals), CUL-112 (Classical Cooking Foundations) and CUL-103 (Nutrition)
-- **905 Total Study Items** (342 CUL-104 quiz + 340 CUL-105 quiz + 223 CUL-105 flashcards)
+- **Multi-Course Support:** CUL-104 (ServSafe), CUL-105 (Kitchen Fundamentals), CUL-112 (Classical Cooking Foundations) and CUL-103 (Nutrition — finished, chapter 1 only)
+- **1120 Total Study Items** (874 quiz + 246 flashcards): CUL-104 342 quiz · CUL-105 340 quiz + 223 flashcards · CUL-112 157 quiz + 23 flashcards · CUL-103 35 quiz (chapter 1 only)
 - **Multiple Study Modes:**
   - Exam Focus (professor-curated)
   - Single Chapter
@@ -296,7 +296,7 @@ See [CHANGELOG.md](./CHANGELOG.md) for detailed version history.
 - Flashcard mode with topic-based decks and tap-to-flip UI
 - Per-course progress tracking, badges, and exam focus
 - Course selector at top of home screen
-- 905 total study items across both courses
+- 905 total study items across both courses (at that release)
 - Admin course switching (CUL-104/CUL-105 toggle)
 - Convex is source of truth for questions; live test reliability fixes
 
@@ -304,11 +304,13 @@ See [CHANGELOG.md](./CHANGELOG.md) for detailed version history.
 
 ## 🎓 Course Information
 
-- **Courses:** CUL-104 (ServSafe) and CUL-105 (Kitchen Fundamentals)
+- **Courses:** CUL-104 (ServSafe), CUL-105 (Kitchen Fundamentals), CUL-112 (Classical Foundations), CUL-103 (Nutrition)
 - **Institution:** Trident Technical College
 - **CUL-104 Target:** ServSafe Manager Certification Exam (15 chapters, 342 questions)
 - **CUL-105 Target:** Midterm + Final Exam (18 topics, 563 items including flashcards)
-- **Total Study Items:** 905 (as of 03-29-2026)
+- **CUL-112:** 9 topics, 180 items (157 quiz + 23 flashcards)
+- **CUL-103:** Finished — chapter 1 only, 35 quiz questions
+- **Total Study Items:** 1120 (874 quiz + 246 flashcards)
 
 ---
 

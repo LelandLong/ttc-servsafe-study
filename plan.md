@@ -186,7 +186,7 @@
 - [x] Wired into both student selector and admin toggle (auto via Object.keys(COURSES))
 
 ### Current Focus
-**CUL-103 Nutrition (fall 2026) is in progress:** chapter 1 is in (35 Q). Chapters 2–5 and 7 arrive weekly — Leland screenshots the DRM'd book, the TTC seat drafts JSON into `private/cul103/`, this seat renumbers into the next 100-block (ch.2 → 5101…) and ships. Quizzes 2–5 are ASSUMED to be book chapters 2–5 (only Quiz 6 = ch.7 is stated); confirm as chapters arrive.
+**CUL-103 Nutrition (fall 2026) is finished:** the course is complete and chapter 1 (35 Q, IDs 5001–5035) is the only CUL-103 chapter in the app — that is final. No further chapters are coming, so the weekly chapter-import workflow is closed. The Quiz 2–6 groups stay wired in COURSES but have no questions behind them.
 
 CUL-104 and CUL-105 are complete. CUL-112 (Summer 1) is in progress: **Quizzes 1–5 are all in the app, verified** (Stocks & Sauces, Poultry, Pork, Fish & Shellfish, Beef). Note: the student's quiz file names do NOT reliably map to D2L's quiz numbers (e.g. `Quiz - 4.pdf` = D2L "Q5 Beef", `Quiz - 5.pdf` = D2L "Q3 Pork") — always read the PDF's D2L title. Remaining protein-cookery PowerPoints not yet mined into questions: Lamb, Veal, Game, Meat Cookery (Poultry, Fish & Shellfish, Beef, and Pork now covered by their quizzes). Remember to push CUL-112 to Convex via admin "Reset to Original".
 
@@ -334,8 +334,8 @@ See [CHANGELOG.md](./CHANGELOG.md) for detailed change descriptions.
 
 ## Notes
 
-- The app now supports **two courses**: CUL-104 (342 questions) and CUL-105 (563 items)
-- **905 total study items** across both courses
+- The app supports **four courses**: CUL-104 (342 quiz), CUL-105 (340 quiz + 223 flashcards), CUL-112 (157 quiz + 23 flashcards), CUL-103 (35 quiz — finished, chapter 1 only)
+- **1120 total study items** (874 quiz + 246 flashcards)
 - CUL-105 midterm approaching — study guide material marked as Exam Focus
 - Professor may request additional questions or corrections for either course
 - Live test feature is actively used during class sessions
