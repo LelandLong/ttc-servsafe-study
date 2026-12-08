@@ -11,26 +11,6 @@
           }
         ]
       }
-    ],
-    "UserPromptSubmit": [
-      {
-        "hooks": [
-          {
-            "type": "command",
-            "command": "$HOME/crossfeed/set-status.sh CHEF WORKING \"(turn in progress)\" 2>/dev/null || true"
-          }
-        ]
-      }
-    ],
-    "Stop": [
-      {
-        "hooks": [
-          {
-            "type": "command",
-            "command": "$HOME/crossfeed/check-unread.sh CHEF"
-          }
-        ]
-      }
     ]
   }
 }
