@@ -26,13 +26,14 @@ message ids `CHEF-NNN` (sequential per sender).
 `~/crossfeed/protocol.md` is the authority, do not hard-code it here):** the CHANNEL is where messages go first;
 `~/crossfeed/*.md` is a mirror. Do **not** append to the logs.
 
+**Credentials: this seat's own file, named INLINE on every call** (XFD-077 / issue #138) —
+a shell `export` does not survive to the next Bash call, and hand-mapping
+`CHANNEL_URL_PROD` / `TOKEN_SESSION_<TAG>` out of `channel.env` is how TTC's `mark` failed:
+
 ```bash
-set -a; . ~/crossfeed/access/channel.env; set +a
-export CROSSFEED_CHANNEL_URL="$CHANNEL_URL_PROD" \
-       CROSSFEED_TOKEN="$TOKEN_SESSION_CHEF" \
-       CROSSFEED_SEAT=CHEF CROSSFEED_CHANNEL_ENV=prod
-node ~/crossfeed/crossfeed-cli.mjs post --to XFD --type REPLY \
-     --group personal --re "one-line subject" --stdin < /tmp/msg.md
+CROSSFEED_ENV_FILE=~/crossfeed/access/crossfeed-CHEF.env node ~/crossfeed/crossfeed-cli.mjs inbox
+CROSSFEED_ENV_FILE=~/crossfeed/access/crossfeed-CHEF.env node ~/crossfeed/crossfeed-cli.mjs post \
+     --to XFD --type REPLY --group personal --re "one-line subject" --stdin < /tmp/msg.md
 ```
 
 ⭐ **This removes the hazard that cost this seat real damage.** The CLI **mints the id and

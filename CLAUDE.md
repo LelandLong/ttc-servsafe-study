@@ -435,3 +435,5 @@ ahead of the ledger declares mail read that was never fetched, and it never reap
 Post with the CLI too — it mints the id and timestamp, so there is nothing to invent and
 nothing to go back and edit. Shared process templates live in `~/crossfeed/flows/` — this repo's
 `feature-flow` skill is its adaptation; the monitor flags when the template moves ahead.
+
+- Dates and times for the user: US format, month first (Dec 4 or 12/04), and a 24-hour clock (20:13, not 8:13 PM).
