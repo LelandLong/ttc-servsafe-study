@@ -1,7 +1,7 @@
 # Chef's Kitchen Multi-Course Study PWA - Development Plan
 
-**Last Updated:** October 18, 2026
-**Current Version:** 10-18-2026-1
+**Last Updated:** December 9, 2026
+**Current Version:** 12-09-2026-1
 
 ---
 
@@ -17,6 +17,7 @@
 ## Current Status
 
 ### Recent Versions
+- **12-09-2026-1** - Removed CUL-103 Nutrition from the app (course, quiz groups, achievements, question files); back to three courses, 1085 items. Saved CUL-103 data is kept but ignored
 - **10-18-2026-1** - Added CUL-103 Nutrition (4th course): chapter 1 (35 Q), Quiz 1–6 + Final Test groups, CUL-103 achievements; synced badges filed under their own course
 - **06-09-2026-4** - CUL-112 "Final: Vocabulary" quiz (23 testable Q from VOCABULARY.pdf); now 180 items, 9 topics
 - **06-09-2026-3** - CUL-112 Quiz 3 (Pork, 15 Q) verified — fills Quiz 3 gap; now 157 items, 8 topics
@@ -186,7 +187,7 @@
 - [x] Wired into both student selector and admin toggle (auto via Object.keys(COURSES))
 
 ### Current Focus
-**CUL-103 Nutrition (fall 2026) is finished:** the course is complete and chapter 1 (35 Q, IDs 5001–5035) is the only CUL-103 chapter in the app — that is final. No further chapters are coming, so the weekly chapter-import workflow is closed. The Quiz 2–6 groups stay wired in COURSES but have no questions behind them.
+**CUL-103 Nutrition was removed from the app (12-09-2026-1).** It is a different kind of class and wasn't useful as a study-bench course, so its course entry, quiz groups, achievements and question files are gone (git history keeps `questions-cul103*.js`). Returning students' saved CUL-103 progress/badges are left in place and ignored; a device set to CUL-103 opens on CUL-104. Convex never held CUL-103 questions.
 
 CUL-104 and CUL-105 are complete. CUL-112 (Summer 1) is in progress: **Quizzes 1–5 are all in the app, verified** (Stocks & Sauces, Poultry, Pork, Fish & Shellfish, Beef). Note: the student's quiz file names do NOT reliably map to D2L's quiz numbers (e.g. `Quiz - 4.pdf` = D2L "Q5 Beef", `Quiz - 5.pdf` = D2L "Q3 Pork") — always read the PDF's D2L title. Remaining protein-cookery PowerPoints not yet mined into questions: Lamb, Veal, Game, Meat Cookery (Poultry, Fish & Shellfish, Beef, and Pork now covered by their quizzes). Remember to push CUL-112 to Convex via admin "Reset to Original".
 
@@ -284,6 +285,7 @@ diner scores, in-app sharing, and meal planning. Full design and phased roadmap 
 
 | Version | Date | Key Changes |
 |---------|------|-------------|
+| 12-09-2026-1 | Dec 9, 2026 | Removed CUL-103 Nutrition; back to three courses (1085 items) |
 | 10-18-2026-1 | Oct 18, 2026 | Added CUL-103 Nutrition (4th course), chapter 1 |
 | 06-09-2026-4 | Jun 9, 2026 | CUL-112 "Final: Vocabulary" quiz (23 testable Q) |
 | 06-09-2026-3 | Jun 9, 2026 | CUL-112 Quiz 3 (Pork) verified — fills Quiz 3 gap |
@@ -334,8 +336,8 @@ See [CHANGELOG.md](./CHANGELOG.md) for detailed change descriptions.
 
 ## Notes
 
-- The app supports **four courses**: CUL-104 (342 quiz), CUL-105 (340 quiz + 223 flashcards), CUL-112 (157 quiz + 23 flashcards), CUL-103 (35 quiz — finished, chapter 1 only)
-- **1120 total study items** (874 quiz + 246 flashcards)
+- The app supports **three courses**: CUL-104 (342 quiz), CUL-105 (340 quiz + 223 flashcards), CUL-112 (157 quiz + 23 flashcards). CUL-103 Nutrition was removed 12-09-2026.
+- **1085 total study items** (839 quiz + 246 flashcards)
 - CUL-105 midterm approaching — study guide material marked as Exam Focus
 - Professor may request additional questions or corrections for either course
 - Live test feature is actively used during class sessions

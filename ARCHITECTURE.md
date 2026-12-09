@@ -2,6 +2,8 @@
 
 Technical deep dive into Chef's Kitchen Study Aid (multi-course culinary PWA) implementation.
 
+**Courses (as of 12-09-2026-1):** CUL-104 (342 quiz) · CUL-105 (340 quiz + 223 flashcards) · CUL-112 (157 quiz + 23 flashcards) — **1085 study items**. CUL-103 Nutrition was removed in 12-09-2026-1. The `COURSES` registry in `index.html` (and `ADMIN_COURSES` in `admin.html`) is the only list of courses; a saved active course that is no longer in it falls back to CUL-104, cloud questions for an unlisted course are skipped, and saved progress/badges under a removed course key are kept but never read.
+
 ---
 
 ## Table of Contents

@@ -6,6 +6,22 @@ Format: `MM-DD-YYYY-BUILD`
 
 ---
 
+## [12-09-2026-1] - December 9, 2026
+
+### Removed
+- **CUL-103: Nutrition is gone from the app.** It is a different kind of class and wasn't a good fit for a quiz-and-flashcard study bench, so it was dropped entirely: no course card, no Quiz 1–6 / Final Test groups, no CUL-103 achievements, no admin course toggle entry. `questions-cul103.js` and `questions-cul103-original.js` are deleted (git history keeps them) and left the service worker's precache list. The app is back to three courses and **1085 study items** (342 + 563 + 180).
+
+### Changed (safety for returning students)
+- **A device still set to CUL-103 opens on CUL-104.** `chefKitchenActiveCourse` (and the admin's saved course) are only honoured when the course still exists; the stored value itself is left alone.
+- **Saved CUL-103 progress and badges are kept but ignored.** Progress stays under its `CUL-103` key and is never shown. Cloud badges with the old `n103…` IDs are parked under `CUL-103` instead of the CUL-104 fallback, so they can't inflate CUL-104's "x / y unlocked" count.
+- **Cloud questions for a course the app doesn't offer are skipped**, rather than falling through to CUL-104 (the old catch-all would have filed them there).
+
+### Verified
+- Read-only check of Convex prod: 1085 questions (CUL-104 342 · CUL-105 563 · CUL-112 180), **none for CUL-103**, and no progress rows hold CUL-103 data or `n103` badges. No backend change and no Convex deploy.
+- In real Chrome (Playwright, every database write intercepted): with `CUL-103` saved as the active course the home opens on CUL-104 with three course cards; a quiz in CUL-104, CUL-105 and CUL-112 each starts, takes an answer and shows the explanation; a CUL-105 flashcard deck flips; the admin course toggle shows CUL-104 / CUL-105 / CUL-112 only and a saved CUL-103 falls back to CUL-104. No console errors.
+
+---
+
 ## [10-18-2026-1] - October 18, 2026
 
 ### Added
