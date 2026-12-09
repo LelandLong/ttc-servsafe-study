@@ -2,7 +2,7 @@
 
 A Progressive Web App (PWA) for culinary course study at Trident Technical College. Supports CUL-104 (ServSafe) and CUL-105 (Kitchen Fundamentals) with quiz questions, flashcards, gamified learning, cloud sync, live tests, and professor dashboard. Ratatouille-inspired rat chef theme.
 
-**Version:** 10-18-2026-1
+**Version:** 12-09-2026-1
 **Deployment:** GitHub Pages
 **Backend:** Convex Cloud (`https://cautious-monitor-526.convex.cloud`)
 
@@ -24,8 +24,8 @@ A Progressive Web App (PWA) for culinary course study at Trident Technical Colle
 ## ✨ Features
 
 ### Student Features
-- **Multi-Course Support:** CUL-104 (ServSafe), CUL-105 (Kitchen Fundamentals), CUL-112 (Classical Cooking Foundations) and CUL-103 (Nutrition — finished, chapter 1 only)
-- **1120 Total Study Items** (874 quiz + 246 flashcards): CUL-104 342 quiz · CUL-105 340 quiz + 223 flashcards · CUL-112 157 quiz + 23 flashcards · CUL-103 35 quiz (chapter 1 only)
+- **Multi-Course Support:** CUL-104 (ServSafe), CUL-105 (Kitchen Fundamentals), and CUL-112 (Classical Cooking Foundations). CUL-103 (Nutrition) was removed 12-09-2026
+- **1085 Total Study Items** (839 quiz + 246 flashcards): CUL-104 342 quiz · CUL-105 340 quiz + 223 flashcards · CUL-112 157 quiz + 23 flashcards
 - **Multiple Study Modes:**
   - Exam Focus (professor-curated)
   - Single Chapter
@@ -304,13 +304,12 @@ See [CHANGELOG.md](./CHANGELOG.md) for detailed version history.
 
 ## 🎓 Course Information
 
-- **Courses:** CUL-104 (ServSafe), CUL-105 (Kitchen Fundamentals), CUL-112 (Classical Foundations), CUL-103 (Nutrition)
+- **Courses:** CUL-104 (ServSafe), CUL-105 (Kitchen Fundamentals), CUL-112 (Classical Foundations)
 - **Institution:** Trident Technical College
 - **CUL-104 Target:** ServSafe Manager Certification Exam (15 chapters, 342 questions)
 - **CUL-105 Target:** Midterm + Final Exam (18 topics, 563 items including flashcards)
 - **CUL-112:** 9 topics, 180 items (157 quiz + 23 flashcards)
-- **CUL-103:** Finished — chapter 1 only, 35 quiz questions
-- **Total Study Items:** 1120 (874 quiz + 246 flashcards)
+- **Total Study Items:** 1085 (839 quiz + 246 flashcards)
 
 ---
 

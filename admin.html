@@ -315,8 +315,6 @@
   <script src="questions-cul112-original.js"></script>
   <script src="questions-cul112.js"></script>
   <script src="questions-cul112-original.js"></script>
-  <script src="questions-cul103.js"></script>
-  <script src="questions-cul103-original.js"></script>
   <script src="version.js"></script>
 
   <script>
@@ -454,19 +452,6 @@
           hasQuizGroups: false,
           examLabel: 'Quiz Focus',
           storageKeySuffix: '_cul112'
-        },
-        'CUL-103': {
-          name: 'CUL-103: Nutrition',
-          shortName: 'Nutrition',
-          questionsVar: 'questionsCUL103',
-          originalVar: 'originalQuestionsCUL103',
-          orgType: 'chapters',
-          orgLabel: 'Chapter',
-          chapters: [1,2,3,4,5,7],   // BOOK chapters; the course skips ch.6 (Quiz 6 = ch.7)
-          hasQuizGroups: true,
-          quizGroups: { 'q1': [1], 'q2': [2], 'q3': [3], 'q4': [4], 'q5': [5], 'q6': [7], 'final': [1,2,3,4,5,7] },
-          examLabel: 'Exam Focus',
-          storageKeySuffix: '_cul103'
         }
       };
 
@@ -513,7 +498,7 @@
       }
 
       function loadOriginalCategories(course) {
-        if (course === 'CUL-105' || course === 'CUL-103') {
+        if (course === 'CUL-105') {
           // Extract categories from the course's own original questions
           var orig = loadOriginalQuestions(course);
           var cats = [];
@@ -810,7 +795,7 @@
             e('span', { className: 'text-gray-600' }, 'Chapters: '),
             e('span', { className: 'font-semibold text-green-600' }, (function(chs) {
               if (!chs || !chs.length) return '1-15';
-              // consecutive (CUL-104) reads as a range; a gap (CUL-103 skips ch.6) is listed
+              // consecutive (CUL-104) reads as a range; a gap is listed
               var consecutive = chs.every(function(c, i) { return i === 0 || c === chs[i - 1] + 1; });
               return consecutive ? chs[0] + '-' + chs[chs.length - 1] : chs.join(', ');
             })(courseConfig.chapters))
@@ -2744,7 +2729,7 @@
             var maxId = questions.reduce(function(max, q) { return Math.max(max, q.id); }, 0);
             formData.id = maxId + 1;
             // Add course-specific fields
-            if (activeCourse === 'CUL-105' || activeCourse === 'CUL-103') {
+            if (activeCourse === 'CUL-105') {
               formData.course = activeCourse;
               if (!formData.type) formData.type = 'quiz';
             }
